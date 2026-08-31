@@ -1,0 +1,7 @@
+import { Button } from "@/components/Button";
+
+export const metadata = { title: "Contact" };
+
+export default function Contact() {
+  return <div className="container"><section className="page-intro"><span className="eyebrow">Let&apos;s talk</span></section><section className="contact-layout"><div className="contact-info"><h1>Have a good idea?</h1><p>Whether you&apos;re starting something new or making something better, I&apos;d love to hear what&apos;s on your mind.</p><a className="contact-email" href="mailto:hello@andiecris.design">hello@andiecris.design ↗</a></div><form className="contact-form" action="mailto:hello@andiecris.design" method="post" encType="text/plain"><div className="form-field"><label htmlFor="name">Your name</label><input id="name" name="name" type="text" required /></div><div className="form-field"><label htmlFor="email">Email address</label><input id="email" name="email" type="email" required /></div><div className="form-field"><label htmlFor="message">Tell me a little about it</label><textarea id="message" name="message" placeholder="What are you working on?" required /></div><button className="button button-dark" type="submit">Send inquiry <span className="button-arrow">↗</span></button></form></section></div>;
+}

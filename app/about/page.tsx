@@ -1,0 +1,5 @@
+export const metadata = { title: "About" };
+
+export default function About() {
+  return <div className="container"><section className="page-intro"><span className="eyebrow">A little context</span><h1>Making space for better ideas.</h1></section><section className="split-section"><span className="section-label">About me</span><div><p className="about-copy">I am an Information Technology enthusiast with a strong interest in technology, software development, and problem-solving. I enjoy learning new IT skills and exploring how technology can be used to create practical solutions.</p><div className="detail-grid"><div><h3>What I bring</h3><ul><li>Product strategy &amp; direction</li><li>UX / UI design systems</li><li>Prototyping &amp; user research</li><li>Creative team leadership</li></ul></div><div><h3>Outside the screen</h3><p>When I&apos;m away from Figma, I&apos;m usually hunting down a great bowl of noodles, taking film photos, or trying to keep my houseplants alive.</p><p>Curiosity is a big part of my practice. It keeps the work surprising.</p></div></div></div></section></div>;
+}
